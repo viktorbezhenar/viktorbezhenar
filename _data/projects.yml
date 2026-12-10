@@ -1,0 +1,39 @@
+# Apps in the home page grid.
+#   status: private | public
+#   private -> shows "Private" (plus status_note if set), no link
+#   public  -> links to url
+#   icon:   optional path, e.g. /assets/icons/readlv.png (square, 180px+).
+#           Without one, a letter tile in `color` is drawn.
+# Going public = set status: public and add url. Nothing else changes.
+
+- name: V-Calm
+  description: Quick, calm breathing sessions
+  status: public
+  status_note: ""
+  url: https://breathe.viktorbezhenar.in.ua/
+  icon: /assets/icons/v-calm.png
+  color: "#0d1626"
+
+- name: ReadLV
+  description: My read-it-later dashboard
+  status: private
+  status_note: ""
+  url: ""
+  icon: /assets/icons/readlv.png
+  color: "#1e2a3b"
+
+- name: IJsbreker
+  description: Conversation cards for strangers and friends
+  status: private
+  status_note: ""
+  url: ""   # public later: https://ijsbreker.viktorbezhenar.in.ua/
+  icon: /assets/icons/ijsbreker.png
+  color: "#2f5590"
+
+- name: AMS Unique Events
+  description: Unrepeatable evenings in Amsterdam
+  status: private
+  status_note: Telegram bot
+  url: ""   # public later: https://t.me/amsterdam_unique_events_bot
+  icon: /assets/icons/ams-unique-events.svg
+  color: "#d2232a"

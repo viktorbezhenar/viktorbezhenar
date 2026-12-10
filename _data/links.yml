@@ -1,0 +1,14 @@
+# Links shown on the home page, in this order.
+# An entry with an empty url is skipped.
+- name: LinkedIn
+  url: https://www.linkedin.com/in/viktor-bezhenar-baaa7657/
+- name: GitHub
+  url: https://github.com/viktorbezhenar
+- name: Goodreads
+  url: https://www.goodreads.com/user/show/159579559-viktor
+- name: Letterboxd
+  url: https://letterboxd.com/vikbz/
+- name: Spotify
+  url: https://open.spotify.com/user/tdb5vyllf8t3rre04rtbjzds8
+- name: Email
+  url: mailto:viktor.bezhenar@gmail.com

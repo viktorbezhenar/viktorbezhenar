@@ -1,0 +1,44 @@
+---
+layout: default
+redirect_from:
+  - /about/
+---
+<section class="intro">
+  <h1>Viktor Bezhenar</h1>
+  <p>I'm a Technical Program Manager who takes AI from research to production at the scale of tens of millions of users. Based in Amsterdam.</p>
+  <p><a href="{{ '/cv/' | relative_url }}">CV</a></p>
+</section>
+
+{%- assign belief = site.data.beliefs -%}
+<section class="belief">
+  <p>“{{ belief.quote }}” <span class="muted">— {{ belief.quote_by }}</span></p>
+  <p>{{ belief.text }}</p>
+</section>
+
+<h2>Things I build</h2>
+<ul class="apps">
+  {%- for app in site.data.projects %}
+  {%- assign public = false %}{% if app.status == "public" and app.url != "" %}{% assign public = true %}{% endif %}
+  <li class="app {{ app.status }}">
+    {%- if public %}<a href="{{ app.url }}">{% else %}<div>{% endif %}
+      <span class="app-icon" style="background: {{ app.color | default: '#777' }}">
+        {%- if app.icon != "" and app.icon %}<img src="{{ app.icon | relative_url }}" alt="">{% else %}{{ app.name | slice: 0 }}{% endif -%}
+      </span>
+      <span class="app-name">{{ app.name }}</span>
+      {%- if app.description != "" %}<span class="app-desc">{{ app.description }}</span>{% endif %}
+      {%- if public == false %}<span class="app-status">Private{% if app.status_note != "" %} · {{ app.status_note }}{% endif %}</span>{% endif %}
+    {% if public %}</a>{% else %}</div>{% endif -%}
+  </li>
+  {%- endfor %}
+</ul>
+
+<h2>About</h2>
+<p>I started my career in 2012 writing test automation for a million-line legacy codebase, then moved into project and program management. Since then I've run projects and programs for a good dozen outsourcing clients at Softengi, Levi9 and Star, led program delivery of the Exonum blockchain at Bitfury, shipped AI and computer-vision features for Ring's doorbells and cameras, used by over 25 million people, and brought clinical AI into Dutch hospitals. Since January 2027: Group AI Platform TPM at Vinted.</p>
+<p>I studied mathematics at Kyiv National University. Outside work I walk my dog, play Magic: The Gathering, catch concerts at Melkweg and Paradiso, read and watch a lot, run half marathons, practise yoga, maintain my homelab, test the limits of AI tools and pipelines, and build small apps like the ones above for myself.</p>
+
+<h2>Reach out</h2>
+<ul class="links">
+  {%- for link in site.data.links %}{% if link.url != "" %}
+  <li><a href="{{ link.url }}">{{ link.name }}</a></li>
+  {%- endif %}{% endfor %}
+</ul>

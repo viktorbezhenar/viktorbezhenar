@@ -1,0 +1,13 @@
+---
+layout: page
+title: Old writing
+permalink: /archive/
+noindex: true
+---
+<p class="muted">Posts from 2019, mostly in Russian: monthly link roundups from my Telegram channel, a hiking trip, and my project-management digests for DOU. Kept here so old links keep working.</p>
+<ul class="archive-list">
+  {%- for post in site.posts %}
+  <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {%- endfor %}
+</ul>
+<p class="muted small">Also from that time: <a href="{{ '/bookmarks.html' | relative_url }}">Linkodrom</a>, my collection of bookmarks.</p>

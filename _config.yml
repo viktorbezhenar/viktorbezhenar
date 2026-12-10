@@ -1,23 +1,32 @@
-title: Vik's think space
+title: Viktor Bezhenar
 author: Viktor Bezhenar
 email: viktor.bezhenar@gmail.com
-description: > # this means to ignore newlines until "twitter_username:"
-  Viktor Bezhenar is an experienced project management professional that likes to write about
-  software development processes, product development, tech trends, just trends and thoughts: so any stuff that comes to mind
-
-theme: minima
-
-twitter_username: vityawassup
-github_username: viktorbezhenar
-#linkedin_username: viktor-bezhenar-baaa7657
-#facebook_username: viktor.bezhenar.5
-
-header_pages:
-
- - about.md
+description: >-
+  Technical program manager in Amsterdam. I take AI from research to production,
+  and build small apps for myself.
+url: https://viktorbezhenar.in.ua
+lang: en
+theme: null   # custom layouts; stops GitHub Pages adding its default Primer theme
 
 plugins:
- - jekyll-feed
- - jekyll-seo-tag
+  - jekyll-seo-tag
+  - jekyll-redirect-from
 
-show_excerpts: true
+defaults:
+  - scope: { path: "" }
+    values:
+      image: /assets/og.png
+  - scope: { path: "", type: posts }
+    values:
+      noindex: true
+
+exclude:
+  - venv
+  - vendor
+  - .idea
+  - .bash_profile
+  - .bash_profile.save
+  - README.md
+  - gemfile
+  - Gemfile.lock
+  - vault-sweep-handoff.md
