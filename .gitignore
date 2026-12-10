@@ -1,0 +1,10 @@
+.bundle/
+vendor/
+.jekyll-cache/
+.sass-cache/
+.claude/
+vault-sweep-handoff.md
+_site/
+venv/
+.idea/
+.bash_profile*
