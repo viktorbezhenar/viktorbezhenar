@@ -31,6 +31,7 @@ description: CV of Viktor Bezhenar, Technical Program Manager in Amsterdam.
 
 - Led large-scale, cross-organisational programs in global ML/AI and high-load cloud computing, accountable from concept to launch: solution design, development, delivery, and the stability and operational quality of what shipped.
 - Led the deployment of AI capabilities in home security. The most prominent example is Smart Video Search: I initiated the business case, secured executive support and kicked off the program, aligning over 30 cross-team dependencies to deliver it to production. I also ran an innovation process for new computer-vision ideas and delivered multiple improvements to Package Alerts.
+- Led the Familiar Faces feature through to its launch on Ring.
 
 <div class="role"><h3>Technical Program Manager · Ring, Kyiv</h3><span class="when">Sep 2019 – Aug 2022</span></div>
 

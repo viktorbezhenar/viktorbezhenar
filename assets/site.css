@@ -5,18 +5,29 @@
   --faint: #e6e5e1;
   --link: #1b1b1a;
   --link-underline: #b9b8b2;
-  color-scheme: light dark;
+  color-scheme: light;
 }
 
+/* Dark: follows the device unless the visitor picked a theme (data-theme on <html>) */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #161615;
     --text: #e8e7e3;
     --muted: #9a9993;
     --faint: #2c2c2a;
     --link: #e8e7e3;
     --link-underline: #5c5b57;
+    color-scheme: dark;
   }
+}
+:root[data-theme="dark"] {
+  --bg: #161615;
+  --text: #e8e7e3;
+  --muted: #9a9993;
+  --faint: #2c2c2a;
+  --link: #e8e7e3;
+  --link-underline: #5c5b57;
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -116,6 +127,17 @@ footer {
 footer a { color: var(--muted); }
 footer a.quiet { font-size: 0.7rem; color: var(--faint); text-decoration: none; }
 footer a.quiet:hover { color: var(--muted); }
+footer { display: flex; justify-content: space-between; align-items: baseline; }
+.theme-toggle {
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.theme-toggle:hover { color: var(--text); }
 
 /* Long-form pages: CV, archive, old posts */
 .page h1 { margin-bottom: 1.5rem; }
@@ -126,5 +148,6 @@ footer a.quiet:hover { color: var(--muted); }
 .archive-list { list-style: none; padding: 0; }
 .archive-list li { display: flex; gap: 1rem; }
 .archive-list time { flex: 0 0 6.5rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.role { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 1rem; }
-.role .when { color: var(--muted); font-size: 0.875rem; }
+.role { margin: 1.75rem 0 0.5rem; }
+.role h3 { margin: 0; }
+.role .when { display: block; color: var(--muted); font-size: 0.875rem; }
