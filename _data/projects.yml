@@ -1,4 +1,5 @@
 # Apps in the home page grid.
+#   tagline: 2-3 words under the name; description is the hover text
 #   status: private | public
 #   private -> shows "Private" (plus status_note if set), no link
 #   public  -> links to url
@@ -8,6 +9,7 @@
 
 - name: V-Calm
   description: Quick, calm breathing sessions
+  tagline: Breathing sessions
   status: public
   status_note: ""
   url: https://breathe.viktorbezhenar.in.ua/
@@ -17,6 +19,7 @@
 # ReadLV itself is private (tailnet only); its card links to its public side, the Read list.
 - name: ReadLV
   description: My read-it-later app, and the things I loved in it
+  tagline: Read-it-later app
   status: public
   status_note: ""
   url: https://read.viktorbezhenar.in.ua/
@@ -26,6 +29,7 @@
 # Also part of ReadLV: links sent to its bookmarks bot, filed into boxes.
 - name: Bookmarks
   description: Sites worth revisiting
+  tagline: Sites worth revisiting
   status: public
   status_note: ""
   url: https://bookmarks.viktorbezhenar.in.ua/
@@ -34,6 +38,7 @@
 
 - name: IJsbreker
   description: Conversation cards for strangers and friends
+  tagline: Conversation cards
   status: public
   status_note: ""
   url: https://ijsbreker.viktorbezhenar.in.ua/
@@ -42,6 +47,7 @@
 
 - name: AMS Unique Events
   description: Unrepeatable evenings in Amsterdam, weekly on Telegram
+  tagline: Amsterdam evenings
   status: public
   status_note: ""
   url: https://t.me/ams_unique_events
