@@ -120,8 +120,6 @@ p { margin: 0 0 1rem; }
 
 /* Links row */
 .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
-.elsewhere { margin: 1rem 0 0; font-size: 0.875rem; color: var(--muted); }
-.elsewhere a { color: var(--muted); }
 
 footer {
   margin-top: 4rem;

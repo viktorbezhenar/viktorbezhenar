@@ -43,4 +43,3 @@ redirect_from:
   <li><a href="{{ link.url }}">{{ link.name }}</a></li>
   {%- endif %}{% endfor %}
 </ul>
-<p class="elsewhere">Also on {% for p in site.data.elsewhere %}<a href="{{ p.url }}">{{ p.name }}</a>{% if forloop.rindex == 2 %} and {% elsif forloop.last == false %}, {% endif %}{% endfor %}.</p>
