@@ -1,17 +1,23 @@
 # "Things I collect" on the home page, in this order.
+# icon: one of read, bookmark, book, film, music (line icons in _includes/collect-icon.html).
 # An entry with an empty url is skipped.
 - name: Read list
-  note: things I loved in my read-it-later app
+  note: articles I loved
+  icon: read
   url: https://read.viktorbezhenar.in.ua/
 - name: Bookmarks
   note: sites worth revisiting
+  icon: bookmark
   url: https://bookmarks.viktorbezhenar.in.ua/
 - name: Goodreads
   note: books
+  icon: book
   url: https://www.goodreads.com/user/show/159579559-viktor
 - name: Letterboxd
   note: films
+  icon: film
   url: https://letterboxd.com/vikbz/
 - name: Spotify
   note: music
+  icon: music
   url: https://open.spotify.com/user/tdb5vyllf8t3rre04rtbjzds8

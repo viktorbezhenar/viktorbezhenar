@@ -115,9 +115,29 @@ p { margin: 0 0 1rem; }
 .app.private .app-icon { opacity: 0.75; }
 
 /* Things I collect */
-.collect { list-style: none; margin: 0; padding: 0; }
-.collect li { margin-bottom: 0.35rem; }
-.collect .muted { font-size: 0.875rem; }
+.collect {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 1.25rem 0.5rem;
+}
+.collect a { display: block; text-decoration: none; color: inherit; }
+.collect-icon {
+  width: 44px;
+  height: 44px;
+  margin: 0 0 0.5rem;
+  border-radius: 22%;
+  display: grid;
+  place-items: center;
+  color: var(--text);
+  box-shadow: inset 0 0 0 1px var(--faint);
+  transition: box-shadow 0.15s;
+}
+.collect a:hover .collect-icon { box-shadow: inset 0 0 0 1px var(--muted); }
+.collect-name { display: block; font-size: 0.9rem; font-weight: 500; white-space: nowrap; }
+.collect-note { display: block; font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-top: 0.15rem; }
 
 /* Links row */
 .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
