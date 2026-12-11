@@ -5,7 +5,7 @@ permalink: /cv/
 description: CV of Viktor Bezhenar, Technical Program Manager in Amsterdam.
 ---
 
-<p class="muted">Group AI Platform TPM at Vinted · Amsterdam · <a href="mailto:viktor.bezhenar@gmail.com">viktor.bezhenar@gmail.com</a> · <a href="https://www.linkedin.com/in/viktor-bezhenar-baaa7657/">LinkedIn</a></p>
+<p class="muted">Group AI Platform TPM at Vinted · Amsterdam · <a href="mailto:hi@viktorbezhenar.in.ua">hi@viktorbezhenar.in.ua</a> · <a href="https://www.linkedin.com/in/viktor-bezhenar-baaa7657/">LinkedIn</a></p>
 
 ## Summary
 
