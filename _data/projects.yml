@@ -23,6 +23,15 @@
   icon: /assets/icons/read-list.svg
   color: "#c8553d"
 
+# Also part of ReadLV: links sent to its bookmarks bot, filed into boxes.
+- name: Bookmarks
+  description: Sites worth revisiting, saved through my Telegram bot
+  status: public
+  status_note: ""
+  url: https://bookmarks.viktorbezhenar.in.ua/
+  icon: /assets/icons/bookmarks.svg
+  color: "#3d6b58"
+
 - name: IJsbreker
   description: Conversation cards for strangers and friends
   status: public

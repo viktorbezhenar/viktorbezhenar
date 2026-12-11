@@ -32,12 +32,6 @@ redirect_from:
   {%- endfor %}
 </ul>
 
-<h2>Things I collect</h2>
-<ul class="collect">
-  {%- for c in site.data.collect %}{% if c.url != "" %}
-  <li><a href="{{ c.url }}"><span class="collect-icon">{% include collect-icon.html icon=c.icon %}</span><span class="collect-name">{{ c.name }}</span><span class="collect-note">{{ c.note }}</span></a></li>
-  {%- endif %}{% endfor %}
-</ul>
 
 <h2>About</h2>
 <p>I started my career in 2012 writing test automation for a million-line legacy codebase, then moved into project and program management. Since then I've run projects and programs for a good dozen outsourcing clients at Softengi, Levi9 and Star, led program delivery of the Exonum blockchain at Bitfury, shipped AI and computer-vision features for Ring's doorbells and cameras, used by over 25 million people, and brought clinical AI into Dutch hospitals. Since January 2027: Group AI Platform TPM at Vinted.</p>
@@ -49,3 +43,4 @@ redirect_from:
   <li><a href="{{ link.url }}">{{ link.name }}</a></li>
   {%- endif %}{% endfor %}
 </ul>
+<p class="elsewhere">Also on {% for p in site.data.elsewhere %}<a href="{{ p.url }}">{{ p.name }}</a>{% if forloop.rindex == 2 %} and {% elsif forloop.last == false %}, {% endif %}{% endfor %}.</p>
