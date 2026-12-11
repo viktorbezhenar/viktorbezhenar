@@ -27,8 +27,8 @@
   status: public
   status_note: ""
   url: https://read.viktorbezhenar.in.ua/
-  icon: ""
-  color: "#3b4a2f"
+  icon: /assets/icons/read-list.svg
+  color: "#c8553d"
 
 - name: IJsbreker
   description: Conversation cards for strangers and friends
