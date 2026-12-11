@@ -24,9 +24,9 @@
 
 - name: IJsbreker
   description: Conversation cards for strangers and friends
-  status: private
+  status: public
   status_note: ""
-  url: ""   # public later: https://ijsbreker.viktorbezhenar.in.ua/
+  url: https://ijsbreker.viktorbezhenar.in.ua/
   icon: /assets/icons/ijsbreker.png
   color: "#2f5590"
 
