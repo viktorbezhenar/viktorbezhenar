@@ -80,18 +80,18 @@ p { margin: 0 0 1rem; }
 /* App grid */
 .apps {
   list-style: none;
-  margin: 0;
+  margin: 1.75rem 0 0; /* icons are heavy blocks: they need more air under the heading than text does */
   padding: 0;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
   gap: 1.5rem 0.5rem;
 }
-.app { text-align: center; }
+.app { text-align: left; } /* left edges line up with the heading and the text column */
 .app a, .app > div { display: block; text-decoration: none; color: inherit; }
 .app-icon {
   width: 64px;
   height: 64px;
-  margin: 0 auto 0.5rem;
+  margin: 0 0 0.6rem;
   border-radius: 22%;
   display: grid;
   place-items: center;
