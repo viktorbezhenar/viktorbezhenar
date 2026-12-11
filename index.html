@@ -22,7 +22,7 @@ redirect_from:
   <li class="app {{ app.status }}">
     {%- if public %}<a href="{{ app.url }}" title="{{ app.description }}">{% else %}<div title="{{ app.description }}">{% endif %}
       <span class="app-icon" style="background: {{ app.color | default: '#777' }}">
-        {%- if app.icon != "" and app.icon %}<img src="{{ app.icon | relative_url }}" alt="">{% else %}{{ app.name | slice: 0 }}{% endif -%}
+        {%- if app.icon != "" and app.icon %}<img src="{{ app.icon | relative_url }}?v={{ site.time | date: '%s' }}" alt="">{% else %}{{ app.name | slice: 0 }}{% endif -%}
       </span>
       <span class="app-name">{{ app.name }}</span>
       {%- assign tag = app.tagline | default: app.description %}{% if tag != "" %}<span class="app-desc">{{ tag }}</span>{% endif %}
