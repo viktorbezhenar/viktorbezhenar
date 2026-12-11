@@ -5,7 +5,7 @@ redirect_from:
 ---
 <section class="intro">
   <h1>Viktor Bezhenar</h1>
-  <p>I'm a Technical Program Manager who takes AI from research to production at the scale of tens of millions of users. Based in Amsterdam.</p>
+  <p>I'm a Technical Program Manager who takes AI from research to production at the scale of tens of millions of users. I also build small apps for myself. Based in Amsterdam.</p>
   <p><a href="{{ '/cv/' | relative_url }}">CV</a></p>
 </section>
 
@@ -30,6 +30,13 @@ redirect_from:
     {% if public %}</a>{% else %}</div>{% endif -%}
   </li>
   {%- endfor %}
+</ul>
+
+<h2>Things I collect</h2>
+<ul class="collect">
+  {%- for c in site.data.collect %}{% if c.url != "" %}
+  <li><a href="{{ c.url }}">{{ c.name }}</a> <span class="muted">{{ c.note }}</span></li>
+  {%- endif %}{% endfor %}
 </ul>
 
 <h2>About</h2>

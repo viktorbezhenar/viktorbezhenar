@@ -114,6 +114,11 @@ p { margin: 0 0 1rem; }
 }
 .app.private .app-icon { opacity: 0.75; }
 
+/* Things I collect */
+.collect { list-style: none; margin: 0; padding: 0; }
+.collect li { margin-bottom: 0.35rem; }
+.collect .muted { font-size: 0.875rem; }
+
 /* Links row */
 .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
 
