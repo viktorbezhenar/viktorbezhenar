@@ -25,7 +25,7 @@
 
 # Also part of ReadLV: links sent to its bookmarks bot, filed into boxes.
 - name: Bookmarks
-  description: Sites worth revisiting, saved through my Telegram bot
+  description: Sites worth revisiting
   status: public
   status_note: ""
   url: https://bookmarks.viktorbezhenar.in.ua/
