@@ -14,16 +14,9 @@
   icon: /assets/icons/v-calm.png
   color: "#0d1626"
 
+# ReadLV itself is private (tailnet only); its card links to its public side, the Read list.
 - name: ReadLV
-  description: My read-it-later dashboard
-  status: private
-  status_note: ""
-  url: ""
-  icon: /assets/icons/readlv.png
-  color: "#1e2a3b"
-
-- name: Read list
-  description: Articles, videos and podcasts I loved
+  description: My read-it-later app, and the things I loved in it
   status: public
   status_note: ""
   url: https://read.viktorbezhenar.in.ua/

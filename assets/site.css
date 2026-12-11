@@ -83,7 +83,7 @@ p { margin: 0 0 1rem; }
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
   gap: 1.5rem 0.5rem;
 }
 .app { text-align: center; }
@@ -102,7 +102,7 @@ p { margin: 0 0 1rem; }
   box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.08);
 }
 .app-icon img { width: 100%; height: 100%; object-fit: cover; }
-.app-name { display: block; font-size: 0.9rem; font-weight: 500; line-height: 1.3; }
+.app-name { display: block; font-size: 0.9rem; font-weight: 500; white-space: nowrap; }
 .app-desc { display: block; font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-top: 0.15rem; }
 .app-status {
   display: inline-block;
