@@ -31,9 +31,9 @@
   color: "#2f5590"
 
 - name: AMS Unique Events
-  description: Unrepeatable evenings in Amsterdam
-  status: private
-  status_note: Telegram bot
-  url: ""   # public later: https://t.me/amsterdam_unique_events_bot
+  description: Unrepeatable evenings in Amsterdam, weekly on Telegram
+  status: public
+  status_note: ""
+  url: https://t.me/ams_unique_events
   icon: /assets/icons/ams-unique-events.svg
   color: "#d2232a"
