@@ -22,6 +22,14 @@
   icon: /assets/icons/readlv.png
   color: "#1e2a3b"
 
+- name: Read list
+  description: Articles, videos and podcasts I loved
+  status: public
+  status_note: ""
+  url: https://read.viktorbezhenar.in.ua/
+  icon: ""
+  color: "#3b4a2f"
+
 - name: IJsbreker
   description: Conversation cards for strangers and friends
   status: public
